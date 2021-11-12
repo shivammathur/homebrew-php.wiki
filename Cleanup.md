@@ -17,6 +17,11 @@ rm -f /Library/LaunchDaemons/homebrew.mxcl.php*
 brew untap homebrew/php
 ```
 
+- Remove the deprecated `exolnet/deprecated` tap, if present:
+```zsh
+brew untap exolnet/deprecated
+```
+
 - Run brew cleanup:
 ```zsh
 brew cleanup
